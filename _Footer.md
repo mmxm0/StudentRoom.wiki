@@ -1,0 +1,1 @@
+![Tela Sobre](https://raw.githubusercontent.com/mmxm0/StudentRoom/desenvolve/RELEASE/screenshots/About.JPG)
